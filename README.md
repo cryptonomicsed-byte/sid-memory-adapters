@@ -17,8 +17,9 @@ values for the SID draft. Part of the SID family; the standard is in
   row (plan task MP-3 adds it, with the rule that only sealed pointers go there). Do not point
   this package at a shared minipae store until that row is merged.
 - Namespace id: this package derives `mem/sid/<16-hex ns_id>` from (owner, agent). The ecosystem
-  plan writes `mem/sid/<sid_id>/*`. They differ; which one wins is a decision for the maintainer
-  (the `ns_id` form keeps the SID id out of the public slug).
+  plan writes `mem/sid/<sid_id>/*`. Default for Dec 8, 2026, pending Bino: keep
+  `mem/sid/<16-hex ns_id>` (it keeps the SID id out of the public slug); minipae will match it
+  in its PR #6, and the plan's wording is superseded.
 
 ## How it fits together
 
