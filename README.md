@@ -55,6 +55,10 @@ python -m unittest discover -s tests -t .
 MINIPAE_DIR=/path/to/minipae python -m unittest tests.test_minipae_adapter   # real InMemoryStore roundtrip
 ```
 
+`ci/github-actions-ci.yml` is the CI workflow (Python 3.11 and 3.12). It is **inactive**: the token that pushed it has no
+`workflow` scope. Add it as `.github/workflows/ci.yml` to turn CI on. One caution: with the package installed, the tests
+still need to run from the repository root (they import `tests.*`).
+
 minipae is deliberately not a dependency (its source has no LICENSE file, open decision 5).
 
 ## Boundaries
