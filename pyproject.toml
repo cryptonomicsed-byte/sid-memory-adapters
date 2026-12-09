@@ -16,3 +16,4 @@ dependencies = ["cryptography>=41"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+include = ["sid_memory_adapters*"]
